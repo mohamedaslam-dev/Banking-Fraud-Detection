@@ -31,7 +31,7 @@ Place `bank_fraud_detection.csv` in the project folder, then:
 
 ```
 pip install -r requirements.txt
-python fraud_detection.py
+fraud_detection_model.py
 ```
 
 ## Data
