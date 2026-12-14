@@ -15,7 +15,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
 # Load data (keep the CSV in the same folder as this script)
-df = pd.read_csv("bank_fraud_detection.csv")
+df = pd.read_csv("Dataset.csv")
 print(df.shape, "Fraud rate:", df["is_fraud"].mean())
 
 # transaction_id is only a row label, so it must not be a feature
