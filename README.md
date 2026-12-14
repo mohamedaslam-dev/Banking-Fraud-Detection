@@ -27,7 +27,7 @@ Best model: logistic regression with class weighting.
 - Changes were made after seeing earlier test results, so scores may be optimistic.
 
 ## How to run
-Place `bank_fraud_detection.csv` in the project folder, then:
+Place `dataset.csv` in the project folder, then:
 
 ```
 pip install -r requirements.txt
